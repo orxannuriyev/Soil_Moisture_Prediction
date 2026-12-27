@@ -1,292 +1,292 @@
 {
     "Zerdab": [
         {
-            "date": "2026-12-26",
-            "soil_moisture": 0.3185
-        },
-        {
             "date": "2026-12-27",
             "soil_moisture": 0.3112
         },
         {
             "date": "2026-12-28",
-            "soil_moisture": 0.311
+            "soil_moisture": 0.3053
         },
         {
             "date": "2026-12-29",
-            "soil_moisture": 0.3026
+            "soil_moisture": 0.3008
         },
         {
             "date": "2026-12-30",
-            "soil_moisture": 0.3062
+            "soil_moisture": 0.2968
         },
         {
             "date": "2026-12-31",
-            "soil_moisture": 0.3403
+            "soil_moisture": 0.3499
         },
         {
             "date": "2027-01-01",
-            "soil_moisture": 0.3342
+            "soil_moisture": 0.3572
         },
         {
             "date": "2027-01-02",
-            "soil_moisture": 0.3244
+            "soil_moisture": 0.3419
         },
         {
             "date": "2027-01-03",
-            "soil_moisture": 0.3164
+            "soil_moisture": 0.3349
         },
         {
             "date": "2027-01-04",
-            "soil_moisture": 0.3082
+            "soil_moisture": 0.3259
         },
         {
             "date": "2027-01-05",
-            "soil_moisture": 0.3031
+            "soil_moisture": 0.3205
         },
         {
             "date": "2027-01-06",
-            "soil_moisture": 0.2979
+            "soil_moisture": 0.3137
         },
         {
             "date": "2027-01-07",
-            "soil_moisture": 0.2948
+            "soil_moisture": 0.3068
         },
         {
             "date": "2027-01-08",
-            "soil_moisture": 0.2904
+            "soil_moisture": 0.3036
+        },
+        {
+            "date": "2027-01-09",
+            "soil_moisture": 0.3063
         }
     ],
     "Quba": [
         {
-            "date": "2026-12-26",
-            "soil_moisture": 0.3346
-        },
-        {
             "date": "2026-12-27",
-            "soil_moisture": 0.3255
+            "soil_moisture": 0.3341
         },
         {
             "date": "2026-12-28",
-            "soil_moisture": 0.3284
+            "soil_moisture": 0.3243
         },
         {
             "date": "2026-12-29",
-            "soil_moisture": 0.3252
+            "soil_moisture": 0.3256
         },
         {
             "date": "2026-12-30",
-            "soil_moisture": 0.336
+            "soil_moisture": 0.3327
         },
         {
             "date": "2026-12-31",
-            "soil_moisture": 0.3613
+            "soil_moisture": 0.3609
         },
         {
             "date": "2027-01-01",
-            "soil_moisture": 0.3503
+            "soil_moisture": 0.3471
         },
         {
             "date": "2027-01-02",
-            "soil_moisture": 0.3326
+            "soil_moisture": 0.3337
         },
         {
             "date": "2027-01-03",
-            "soil_moisture": 0.3225
+            "soil_moisture": 0.3244
         },
         {
             "date": "2027-01-04",
-            "soil_moisture": 0.3177
+            "soil_moisture": 0.3256
         },
         {
             "date": "2027-01-05",
-            "soil_moisture": 0.3178
+            "soil_moisture": 0.3248
         },
         {
             "date": "2027-01-06",
-            "soil_moisture": 0.3164
+            "soil_moisture": 0.3254
         },
         {
             "date": "2027-01-07",
-            "soil_moisture": 0.3142
+            "soil_moisture": 0.3245
         },
         {
             "date": "2027-01-08",
-            "soil_moisture": 0.3133
+            "soil_moisture": 0.326
+        },
+        {
+            "date": "2027-01-09",
+            "soil_moisture": 0.3259
         }
     ],
     "Lenkeran": [
         {
-            "date": "2026-12-26",
-            "soil_moisture": 0.373
-        },
-        {
             "date": "2026-12-27",
-            "soil_moisture": 0.3661
+            "soil_moisture": 0.362
         },
         {
             "date": "2026-12-28",
-            "soil_moisture": 0.3681
+            "soil_moisture": 0.3643
         },
         {
             "date": "2026-12-29",
-            "soil_moisture": 0.3619
+            "soil_moisture": 0.3626
         },
         {
             "date": "2026-12-30",
-            "soil_moisture": 0.3599
+            "soil_moisture": 0.357
         },
         {
             "date": "2026-12-31",
-            "soil_moisture": 0.4083
+            "soil_moisture": 0.4005
         },
         {
             "date": "2027-01-01",
-            "soil_moisture": 0.4261
+            "soil_moisture": 0.4139
         },
         {
             "date": "2027-01-02",
-            "soil_moisture": 0.4253
+            "soil_moisture": 0.4276
         },
         {
             "date": "2027-01-03",
-            "soil_moisture": 0.4053
+            "soil_moisture": 0.4107
         },
         {
             "date": "2027-01-04",
-            "soil_moisture": 0.3901
+            "soil_moisture": 0.4038
         },
         {
             "date": "2027-01-05",
-            "soil_moisture": 0.3824
+            "soil_moisture": 0.3974
         },
         {
             "date": "2027-01-06",
-            "soil_moisture": 0.3746
+            "soil_moisture": 0.3971
         },
         {
             "date": "2027-01-07",
-            "soil_moisture": 0.3633
+            "soil_moisture": 0.3835
         },
         {
             "date": "2027-01-08",
-            "soil_moisture": 0.3605
+            "soil_moisture": 0.3723
+        },
+        {
+            "date": "2027-01-09",
+            "soil_moisture": 0.3674
         }
     ],
     "Baku": [
         {
-            "date": "2026-12-26",
-            "soil_moisture": 0.2847
-        },
-        {
             "date": "2026-12-27",
-            "soil_moisture": 0.2795
+            "soil_moisture": 0.2782
         },
         {
             "date": "2026-12-28",
-            "soil_moisture": 0.2757
+            "soil_moisture": 0.2761
         },
         {
             "date": "2026-12-29",
-            "soil_moisture": 0.271
+            "soil_moisture": 0.2703
         },
         {
             "date": "2026-12-30",
-            "soil_moisture": 0.265
+            "soil_moisture": 0.266
         },
         {
             "date": "2026-12-31",
-            "soil_moisture": 0.3778
+            "soil_moisture": 0.3057
         },
         {
             "date": "2027-01-01",
-            "soil_moisture": 0.359
+            "soil_moisture": 0.3194
         },
         {
             "date": "2027-01-02",
-            "soil_moisture": 0.3358
+            "soil_moisture": 0.3139
         },
         {
             "date": "2027-01-03",
-            "soil_moisture": 0.3227
+            "soil_moisture": 0.3215
         },
         {
             "date": "2027-01-04",
-            "soil_moisture": 0.3125
+            "soil_moisture": 0.3207
         },
         {
             "date": "2027-01-05",
-            "soil_moisture": 0.3061
+            "soil_moisture": 0.3134
         },
         {
             "date": "2027-01-06",
-            "soil_moisture": 0.2984
+            "soil_moisture": 0.3076
         },
         {
             "date": "2027-01-07",
-            "soil_moisture": 0.2917
+            "soil_moisture": 0.2985
         },
         {
             "date": "2027-01-08",
-            "soil_moisture": 0.2884
+            "soil_moisture": 0.2919
+        },
+        {
+            "date": "2027-01-09",
+            "soil_moisture": 0.2889
         }
     ],
     "Saatli": [
         {
-            "date": "2026-12-26",
-            "soil_moisture": 0.3417
-        },
-        {
             "date": "2026-12-27",
-            "soil_moisture": 0.3265
+            "soil_moisture": 0.3399
         },
         {
             "date": "2026-12-28",
-            "soil_moisture": 0.3166
+            "soil_moisture": 0.3263
         },
         {
             "date": "2026-12-29",
-            "soil_moisture": 0.3059
+            "soil_moisture": 0.3169
         },
         {
             "date": "2026-12-30",
-            "soil_moisture": 0.3041
+            "soil_moisture": 0.3077
         },
         {
             "date": "2026-12-31",
-            "soil_moisture": 0.3605
+            "soil_moisture": 0.3578
         },
         {
             "date": "2027-01-01",
-            "soil_moisture": 0.3514
+            "soil_moisture": 0.347
         },
         {
             "date": "2027-01-02",
-            "soil_moisture": 0.3454
+            "soil_moisture": 0.3379
         },
         {
             "date": "2027-01-03",
-            "soil_moisture": 0.3382
+            "soil_moisture": 0.3354
         },
         {
             "date": "2027-01-04",
-            "soil_moisture": 0.3344
+            "soil_moisture": 0.3321
         },
         {
             "date": "2027-01-05",
-            "soil_moisture": 0.3287
+            "soil_moisture": 0.3277
         },
         {
             "date": "2027-01-06",
-            "soil_moisture": 0.3306
+            "soil_moisture": 0.3216
         },
         {
             "date": "2027-01-07",
-            "soil_moisture": 0.3221
+            "soil_moisture": 0.3118
         },
         {
             "date": "2027-01-08",
-            "soil_moisture": 0.3138
+            "soil_moisture": 0.3048
+        },
+        {
+            "date": "2027-01-09",
+            "soil_moisture": 0.3072
         }
     ]
 }
